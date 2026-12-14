@@ -1,0 +1,6 @@
+# 嚴禁上傳任何機密設定與 WiFi 密碼
+secrets.py
+.env
+__pycache__/
+*.pyc
+.DS_Store
