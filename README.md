@@ -3,6 +3,9 @@
 > **12/22（二）實體 ESP32 期末專題（40%）**  
 > 一台實際運行於 **CIRCUS Pi EZ Start Kit+ (V2.04) × ESP32-S** 的童軍庫房實體終端機，整合 **9 種硬體互動**：OLED 狀態螢幕、藍色旋鈕、外接 4x4 矩陣鍵盤、板載雙按鈕、3 顆全彩 RGB 尋架燈、無源蜂鳴器、DHT11 防潮溫濕度感測器，以及外接 **SG90 360° 連續旋轉伺服馬達電子櫃鎖**！
 
+🎬 **實機運作 Demo 影片**：  
+👉 https://drive.google.com/file/d/1i1biaZWsS_psEkrhX6xFY3zv9LLT_zh7/view?usp=sharing
+
 ---
 
 ## 🔌 CIRCUS Pi EZ Start Kit+ (V2.04) 實體接線表
